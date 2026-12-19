@@ -1,12 +1,11 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Deepika Sivakumar, Data Analyst, MSc Data Science and Analytics, University of Leeds">
+  <a name="header"><img src="assets/header.svg" width="100%" alt="Deepika Sivakumar, Data Analyst, MSc Data Science and Analytics, University of Leeds"></a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/deepika-s0604/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="https://deepika-2004.github.io"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio"></a>
   <a href="https://github.com/Deepika-2004?tab=repositories"><img src="assets/link-projects.svg" height="38" alt="Projects"></a>
-  <a href="mailto:sdpka2020@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email"></a>
 </p>
 
 <details>
@@ -22,7 +21,7 @@
 | **Availability** | 3 to 4 weeks' notice |
 | **Current role** | Data Entry Analyst, BICS Laboratories |
 | **Core stack** | Python · SQL · R · Power BI · Excel |
-| **Contact** | [sdpka2020@gmail.com](mailto:sdpka2020@gmail.com) · [LinkedIn](https://www.linkedin.com/in/deepika-s0604/) |
+| **Contact** | sdpka2020@gmail.com · [LinkedIn](https://www.linkedin.com/in/deepika-s0604/) |
 
 </details>
 
@@ -39,16 +38,20 @@ I'm a data analyst with an MSc in Data Science &amp; Analytics (Distinction) fro
 - **Open to** data analyst, data scientist, pricing and business analyst roles
 
 <p align="center">
-  <img src="assets/impact.svg" width="100%" alt="7.3M trade durations modelled; 958K retail transactions analysed; 100K+ collision records integrated; 281 local authorities compared">
+  <a name="impact"><img src="assets/impact.svg" width="100%" alt="7.3M trade durations modelled; 958K retail transactions analysed; 100K+ collision records integrated; 281 local authorities compared"></a>
 </p>
 
 ### Toolkit
 
-| Languages & tools | Analysis & modelling |
+| Area | Skills |
 | :-- | :-- |
-| Python · SQL · R · pandas · NumPy · scikit-learn · GeoPandas · Git | Statistical analysis · time series · forecasting · ARIMA · ACD models · hypothesis testing · machine learning |
-| **Data quality & engineering** | **Reporting & visualisation** |
-| Data cleaning · validation checks · anomaly detection · multi-source integration · automated pipelines | Power BI · DAX · KPI dashboards · advanced Excel · pivot tables · report writing · LaTeX |
+| **Languages** | Python · R · SQL |
+| **Python libraries** | pandas · NumPy · SciPy · statsmodels · scikit-learn · XGBoost · LightGBM · GeoPandas · matplotlib · seaborn |
+| **Statistics & modelling** | Hypothesis testing · regression · time-series forecasting (ARIMA, ACD) · maximum likelihood estimation · classification · class-imbalance handling (SMOTE) |
+| **Data quality & engineering** | Data cleaning & validation · anomaly detection · multi-source integration · automated pipelines |
+| **BI & reporting** | Power BI (DAX, KPI dashboards) · Excel (advanced formulas, pivot tables) · stakeholder reports |
+| **Tools & workflow** | Git & GitHub · Jupyter · RStudio · LaTeX |
+| **Currently learning** | DuckDB · dbt · medallion architecture |
 
 ### Featured projects
 
@@ -119,7 +122,7 @@ I'm a data analyst with an MSc in Data Science &amp; Analytics (Distinction) fro
 ### Experience & education
 
 <p align="center">
-  <img src="assets/timeline.svg" width="100%" alt="Career timeline from 2021 to 2026, drawn as a git commit graph with career, education and experience branches">
+  <a name="timeline"><img src="assets/timeline.svg" width="100%" alt="Career timeline from 2021 to 2026, drawn as a git commit graph with career, education and experience branches"></a>
 </p>
 
 <details>
@@ -130,7 +133,6 @@ I'm a data analyst with an MSc in Data Science &amp; Analytics (Distinction) fro
 | :-- | :-- | :-- |
 | Oct 2026 to now | **Data Entry Analyst** | BICS Laboratories, Brighouse |
 | Aug to Sep 2026 | Virtual Work Experience, feasibility study team | Aevum Foundry AI |
-| Jul 2026 | Audit Assistant, 58-criteria accreditation audit | University of Leeds & LUU |
 | Apr 2026 | Data Science Job Simulation, churn model with ROC-AUC 0.86 | Lloyds Banking Group (Forage) |
 | 2025 to 2026 | **MSc Data Science & Analytics**, Distinction | University of Leeds |
 | Jan to May 2025 | Student Research Intern, R&D, ML model with 89% accuracy | boAt Lifestyle, Bengaluru |
@@ -148,15 +150,8 @@ I'm a data analyst with an MSc in Data Science &amp; Analytics (Distinction) fro
 | **International Excellence Scholarship**, University of Leeds | [Complete Data Science & Machine Learning](https://www.udemy.com/certificate/UC-b3d2b43a-d10d-44db-85dd-8c94d341e306/), Udemy |
 | | [SQL (Basic)](https://www.hackerrank.com/certificates/1883d16aaebc), HackerRank |
 
-### Contribution streak
-
 <p align="center">
-  <img src="assets/streak-art.svg" height="195" alt="Illustration of rising bars with a small sprout">
-  <img src="https://streak-stats.demolab.com?user=Deepika-2004&background=FBFAF6&border=E3DFD3&stroke=E3DFD3&ring=586B52&fire=B08D50&currStreakNum=2B2A24&sideNums=2B2A24&currStreakLabel=586B52&sideLabels=6B6A5E&dates=8A8977&border_radius=12" height="195" alt="GitHub contribution streak for Deepika-2004">
+  <a name="motto"><img src="assets/motto.svg" width="100%" alt="Small commits, steady growth. Progress, like a time series, is built one observation at a time."></a>
 </p>
 
-<p align="center">
-  <img src="assets/quote.svg" width="100%" alt="Progress, like a time series, is built one observation at a time.">
-</p>
-
-<p align="center"><sub>Leeds, UK · Full UK right to work · <a href="mailto:sdpka2020@gmail.com">sdpka2020@gmail.com</a></sub></p>
+<p align="center"><sub>Leeds, UK · Full UK right to work · sdpka2020@gmail.com</sub></p>
